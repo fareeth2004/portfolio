@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Fareeth Aslam | Front‑End Developer</title>
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background: #0d1117;
+            font-family: 'Inter', sans-serif;
+            color: #c9d1d9;
+        }
+
+        header {
+            background: #161b22;
+            border-bottom: 1px solid #30363d;
+            padding: 40px 0;
+        }
+
+        .container {
+            width: 92%;
+            max-width: 1100px;
+            margin: auto;
+        }
+
+        .header-flex {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+
+        .profile-box {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+        }
+
+        .profile-box img {
+            width: 110px;
+            height: 110px;
+            border-radius: 50%;
+            border: 4px solid #58a6ff;
+            object-fit: cover;
+        }
+
+        h1 {
+            font-size: 40px;
+            margin: 0;
+            font-weight: 800;
+        }
+
+        h2.section-title {
+            font-size: 28px;
+            font-weight: 700;
+            color: #58a6ff;
+            margin-bottom: 18px;
+            position: relative;
+        }
+
+        h2.section-title::after {
+            content: "";
+            position: absolute;
+            left: 0;
+            bottom: -4px;
+            width: 45px;
+            height: 3px;
+            background: #58a6ff;
+            border-radius: 10px;
+        }
+
+        .card {
+            background: #161b22;
+            border: 1px solid #30363d;
+            padding: 22px;
+            border-radius: 14px;
+            margin-bottom: 30px;
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(88, 166, 255, 0.1);
+        }
+
+        .badge {
+            background: #30363d;
+            color: #9aa1a9;
+            padding: 6px 14px;
+            font-size: 13px;
+            border-radius: 20px;
+            margin: 5px;
+            display: inline-block;
+        }
+
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+        }
+
+        .projects-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 20px;
+        }
+
+        a {
+            color: #58a6ff;
+            text-decoration: none;
+            transition: 0.2s;
+        }
+
+        a:hover {
+            color: white;
+        }
+
+        .github-btn {
+            display: inline-flex;
+            align-items: center;
+            background: #58a6ff;
+            padding: 12px 20px;
+            border-radius: 10px;
+            color: #fff;
+            font-weight: 600;
+            margin-top: 15px;
+            transition: 0.3s;
+        }
+
+        .github-btn:hover {
+            background: #1f6feb;
+            transform: scale(1.05);
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            color: #707c86;
+            font-size: 14px;
+            border-top: 1px solid #30363d;
+            margin-top: 40px;
+        }
+
+        @media(max-width: 700px) {
+            .header-flex {
+                text-align: center;
+                flex-direction: column;
+                gap: 20px;
+            }
+        }
+    </style>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header>
+    <div class="container header-flex">
+        <div class="profile-box">
+            <img src="Fareeth_Aslam_image.jpg" alt="Profile Photo" />
+            <div>
+                <h1>Fareeth Aslam</h1>
+                <p style="font-size: 20px; color: #58a6ff; margin-top: 4px; font-weight: 600;">Front-End Developer (Intern)</p>
+            </div>
+        </div>
+
+        <div style="line-height: 1.6; text-align: right;">
+            <p>Tamil Nadu, India</p>
+            <p>📞 +91 93459 88869</p>
+            <a href="mailto:fareethaslam1997@gmail.com">📧 fareethaslam1997@gmail.com</a><br>
+            <a href="https://www.linkedin.com/in/fareeth-aslam-b43b8b327/">LinkedIn Profile</a>
+        </div>
+    </div>
+</header>
+
+<main class="container" style="padding: 40px 0;">
+
+    <!-- Objective -->
+    <section>
+        <h2 class="section-title">Objective</h2>
+        <div class="card">
+            <p>
+                Motivated 4th-semester B.E. CSE student with strong knowledge of HTML, CSS, JavaScript, and Linux.
+                Passionate about building clean user interfaces and real-world projects. Actively seeking a front-end
+                development internship to grow professionally.
+            </p>
+        </div>
+    </section>
+
+    <!-- Skills -->
+    <section>
+        <h2 class="section-title">Skills</h2>
+        <div class="skills-grid">
+
+            <div class="card">
+                <h3 style="color: #58a6ff; font-size: 20px; margin-bottom: 14px;">Frontend</h3>
+                <span class="badge">HTML</span>
+                <span class="badge">CSS</span>
+                <span class="badge">JavaScript</span>
+                <span class="badge">Responsive Design</span>
+            </div>
+
+            <div class="card">
+                <h3 style="color: #58a6ff; font-size: 20px; margin-bottom: 14px;">Tools</h3>
+                <span class="badge">Git</span>
+                <span class="badge">GitHub</span>
+                <span class="badge">VS Code</span>
+                <span class="badge">Debugging</span>
+            </div>
+
+            <div class="card">
+                <h3 style="color: #58a6ff; font-size: 20px; margin-bottom: 14px;">Other Skills</h3>
+                <span class="badge">Ubuntu Linux</span>
+                <span class="badge">Terminal Commands</span>
+                <span class="badge">DOM Manipulation</span>
+                <span class="badge">Basic UI/UX</span>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Projects -->
+    <section style="margin-top: 40px;">
+        <h2 class="section-title">Projects</h2>
+        <div class="projects-grid">
+
+            <div class="card">
+                <h3 style="font-size: 24px; margin-bottom: 6px;">YouTube Clone</h3>
+                <p style="color: #7d8590; font-size: 14px;">Static Frontend Project</p>
+                <ul>
+                    <li>Developed a clean static homepage similar to YouTube.</li>
+                    <li>Built using HTML, CSS & JavaScript.</li>
+                </ul>
+                <a href="https://fareeth2004.github.io/YouTube-clone/">View Project →</a>
+            </div>
+
+            <div class="card">
+                <h3 style="font-size: 24px; margin-bottom: 6px;">To‑Do List App</h3>
+                <p style="color: #7d8590; font-size: 14px;">JavaScript Project</p>
+                <ul>
+                    <li>Task creation, deletion, and simple UI interactions.</li>
+                    <li>Shows DOM handling skills.</li>
+                </ul>
+                <a href="https://fareeth2004.github.io/Todo-List/todoList.html">View Project →</a>
+            </div>
+
+            <div class="card">
+                <h3 style="font-size: 24px; margin-bottom: 6px;">Amazon Clone (In Progress)</h3>
+                <p style="color: #7d8590; font-size: 14px;">Frontend E‑commerce</p>
+                <ul>
+                    <li>Working on UI, layout and cart structure.</li>
+                    <li>Features updating regularly.</li>
+                </ul>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Education -->
+    <section style="margin-top: 40px;">
+        <h2 class="section-title">Education</h2>
+        <div class="card">
+            <h3 style="font-size: 22px;">B.E. Computer Science and Engineering</h3>
+            <p style="color: #58a6ff;">Annamalai University</p>
+            <p style="color: #7d8590;">Currently 4th Semester</p>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section style="margin-top: 40px; text-align: center;">
+        <h2 class="section-title" style="margin: auto; width: fit-content;">Let's Connect</h2>
+        <div class="card" style="max-width: 600px; margin: auto;">
+            <p>
+                I’m a dedicated learner focused on improving as a front-end developer.
+                Open to remote and on-site internships. Let's connect and build something meaningful!
+            </p>
+
+            <a href="https://github.com/fareeth2004" class="github-btn">Visit My GitHub</a>
+        </div>
+    </section>
+
+</main>
+
+<footer>
+    Designed & Built by Fareeth Aslam — © 2025
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
